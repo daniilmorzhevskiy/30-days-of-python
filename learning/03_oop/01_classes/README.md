@@ -1,3 +1,5 @@
+> 📖 **Теория модуля:** [../THEORY.md](../THEORY.md) — прочти перед решением задач.
+
 # BankAccount
 
 Implement a `BankAccount` class.

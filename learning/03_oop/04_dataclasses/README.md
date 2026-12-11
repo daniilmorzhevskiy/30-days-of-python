@@ -1,3 +1,5 @@
+> 📖 **Теория модуля:** [../THEORY.md](../THEORY.md) — прочти перед решением задач.
+
 # Point (dataclasses)
 
 Use `@dataclass` to implement an immutable `Point(x, y)`.

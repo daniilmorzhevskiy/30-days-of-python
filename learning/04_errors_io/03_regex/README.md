@@ -1,3 +1,5 @@
+> 📖 **Теория модуля:** [./THEORY.md](./THEORY.md) — прочти перед решением задач.
+
 # Extract emails
 
 Implement `extract_emails(text)` returning a list of email addresses found,

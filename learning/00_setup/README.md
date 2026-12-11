@@ -1,3 +1,5 @@
+> 📖 **Теория модуля:** [./THEORY.md](./THEORY.md) — прочти перед решением задач.
+
 # 00 · Setup & tooling
 
 Goal: get a working interpreter, a virtual environment, and `pytest` running.

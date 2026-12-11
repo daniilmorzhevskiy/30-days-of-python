@@ -1,3 +1,5 @@
+> 📖 **Теория модуля:** [../THEORY.md](../THEORY.md) — прочти перед решением задач.
+
 # Factorial
 
 Implement `factorial(n)`.

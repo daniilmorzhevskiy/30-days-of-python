@@ -1,3 +1,5 @@
+> 📖 **Теория модуля:** [../THEORY.md](../THEORY.md) — прочти перед решением задач.
+
 # HTML tag builder (*args / **kwargs)
 
 Implement `make_tag(name, *children, **attrs)` returning an HTML string.
