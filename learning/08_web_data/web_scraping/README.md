@@ -91,3 +91,14 @@ For reference check the [beautifulsoup documentation](https://www.crummy.com/sof
 2. Scrape the presidents table and store the data as json(https://en.wikipedia.org/wiki/List_of_presidents_of_the_United_States). The table is not very structured and the scrapping may take very long time.
 
 🎉 CONGRATULATIONS ! 🎉
+
+## 🧪 Упражнение (мягкий тест)
+
+Реализуй `extract_links(html)` -> список значений `href` всех `<a>` по порядку (теги без href пропускай). Парси строку через BeautifulSoup, сеть не нужна.
+
+Реализуй `task.py`, затем:
+```bash
+pytest learning/08_web_data/web_scraping/
+```
+
+Тест скипнется, пока не установлен `beautifulsoup4` (`pip install -r requirements.txt`).

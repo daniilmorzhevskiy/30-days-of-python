@@ -1259,3 +1259,14 @@ To summarise, the main differences with python lists are:
 ## 💻 Exercises: Day 24
 
 1. Repeat all the examples
+
+## 🧪 Упражнение (мягкий тест)
+
+Реализуй `row_means(matrix)` -> `np.ndarray` со средним каждой строки двумерного списка. Используй `np.asarray(...).mean(axis=1)`.
+
+Реализуй `task.py`, затем:
+```bash
+pytest learning/07_data/numpy/
+```
+
+Тест скипнется, пока не установлен `numpy`.

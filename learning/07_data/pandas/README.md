@@ -1198,3 +1198,14 @@ print(df[df['Ages'] < 120])
     - Explore the data and make sense of it
 
 🎉 CONGRATULATIONS ! 🎉
+
+## 🧪 Упражнение (мягкий тест)
+
+Реализуй `average_by(records, group_col, value_col)` -> словарь `{значение_группы: среднее}`. `records` — список словарей; построй `DataFrame`, сгруппируй по `group_col`, усредни `value_col`.
+
+Реализуй `task.py`, затем:
+```bash
+pytest learning/07_data/pandas/
+```
+
+Тест скипнется, пока не установлен `pandas`.

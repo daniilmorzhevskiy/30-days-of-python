@@ -642,3 +642,14 @@ Now, we have deleted the students collection from the database.
 ## 💻 Exercises: Day 27
 
 🎉 CONGRATULATIONS ! 🎉
+
+## 🧪 Упражнение (мягкий тест)
+
+Реализуй `build_filter(name, min_age, tags)` -> словарь-запрос MongoDB: `name` -> `{'name': ...}`, `min_age` -> `{'age': {'$gte': ...}}`, `tags` -> `{'tags': {'$in': [...]}}`. Пустые аргументы не включаются.
+
+Реализуй `task.py`, затем:
+```bash
+pytest learning/08_web_data/mongodb/
+```
+
+Реальный CRUD требует запущенного `mongod` — см. ссылку на PyMongo в `solution.py`.

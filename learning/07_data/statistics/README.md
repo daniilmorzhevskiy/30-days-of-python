@@ -1223,3 +1223,12 @@ To summarize, the main differences with python lists are:
 1. Repeat all the examples
 
 🎉 CONGRATULATIONS ! 🎉
+
+## 🧪 Упражнение (мягкий тест)
+
+Реализуй `summary(data)` -> dict `{mean, median, pstdev}` (округли до 4 знаков), используя модуль `statistics`.
+
+Реализуй `task.py`, затем:
+```bash
+pytest learning/07_data/statistics/
+```
