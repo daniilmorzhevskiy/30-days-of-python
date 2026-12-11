@@ -18,7 +18,7 @@ pip install -r requirements.txt
 
 ## 3. Run the sanity test
 ```bash
-pytest learning/00_setup/test_task.py
+pytest learning/00_setup/test_setup.py
 ```
 It should pass immediately — if it does, your toolchain works.
 

@@ -12,7 +12,7 @@ some_task/
   README.md        # the spec: goal, signature, examples, acceptance criteria
   task.py          # YOUR file. A stub that raises NotImplementedError.
   solution.py      # reference answer + links to docs/articles in comments
-  test_task.py     # pytest checks. Import target is task.py by default.
+  test_<topic>.py  # pytest checks (uniquely named per folder). Imports task.py by default.
 ```
 
 Workflow per task:
@@ -22,8 +22,11 @@ Workflow per task:
 3. Run the test for that task (red -> green):
 
    ```bash
-   pytest learning/01_fundamentals/02_strings/test_task.py
+   pytest learning/01_fundamentals/02_strings/        # or run the folder
    ```
+
+   (Test files are named per topic, e.g. `test_strings.py` — running the folder
+   finds it without needing the exact filename.)
 
 4. Stuck? Open `solution.py` — it has the answer and curated links.
 
