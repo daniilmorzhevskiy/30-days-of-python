@@ -1,5 +1,12 @@
 # 🐍 30 Days Of Python
 
+> **Test-driven learning track → [LEARNING.md](./LEARNING.md)**
+> This fork adds a graded, test-driven path to **Strong Junior Python Developer**
+> under [`learning/`](./learning) (fundamentals → OOP → pythonic → mini-projects)
+> and [`advanced/`](./advanced) (pytest, build-your-own-API with Flask & FastAPI,
+> Playwright, Selenium), plus a [`postman_js/`](./postman_js) track for API
+> testing in JavaScript. The `NN_Day_*` folders below remain as reference reading.
+
 |# Day | Topics                                                    |
 |------|:---------------------------------------------------------:|
 | 01  |  [Introduction](./readme.md)|

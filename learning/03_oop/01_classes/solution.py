@@ -1,0 +1,20 @@
+# Classes: __init__, instance attributes, methods, invariants.
+# classes tutorial -> https://docs.python.org/3/tutorial/classes.html
+# OOP in Python -> https://realpython.com/python3-object-oriented-programming/
+
+class BankAccount:
+    def __init__(self, owner, balance=0):
+        self.owner = owner
+        self.balance = balance
+
+    def deposit(self, amount):
+        if amount <= 0:
+            raise ValueError("deposit must be positive")
+        self.balance += amount
+
+    def withdraw(self, amount):
+        if amount <= 0:
+            raise ValueError("withdrawal must be positive")
+        if amount > self.balance:
+            raise ValueError("insufficient funds")
+        self.balance -= amount
