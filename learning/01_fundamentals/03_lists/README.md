@@ -1,3 +1,5 @@
+> 📖 **Теория модуля:** [./THEORY.md](./THEORY.md) — прочти перед решением задач.
+
 # De-duplicate, preserve order
 
 Implement `dedupe(items)` returning a new list with duplicates removed,

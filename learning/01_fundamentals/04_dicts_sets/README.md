@@ -1,3 +1,5 @@
+> 📖 **Теория модуля:** [./THEORY.md](./THEORY.md) — прочти перед решением задач.
+
 # Character frequency
 
 Implement `char_frequency(text)` -> dict mapping each character to its count.

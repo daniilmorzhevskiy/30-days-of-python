@@ -1,3 +1,5 @@
+> 📖 **Теория модуля:** [./THEORY.md](./THEORY.md) — прочти перед решением задач.
+
 # FizzBuzz
 
 Implement `fizzbuzz(n)` returning a list of length `n` (for 1..n):

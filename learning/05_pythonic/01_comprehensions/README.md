@@ -1,3 +1,5 @@
+> 📖 **Теория модуля:** [./THEORY.md](./THEORY.md) — прочти перед решением задач.
+
 # Comprehensions
 
 Implement with comprehensions (no manual loops needed):

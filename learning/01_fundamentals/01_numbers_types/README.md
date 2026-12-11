@@ -1,3 +1,5 @@
+> 📖 **Теория модуля:** [./THEORY.md](./THEORY.md) — прочти перед решением задач.
+
 # Temperature conversion
 
 Implement `celsius_to_fahrenheit(c)` and `fahrenheit_to_celsius(f)`.

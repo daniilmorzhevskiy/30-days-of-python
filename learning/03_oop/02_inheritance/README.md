@@ -1,3 +1,5 @@
+> 📖 **Теория модуля:** [../THEORY.md](../THEORY.md) — прочти перед решением задач.
+
 # Shapes (inheritance + polymorphism)
 
 Implement a base class `Shape` with a method `area()` that raises

@@ -1,3 +1,5 @@
+> 📖 **Теория модуля:** [../THEORY.md](../THEORY.md) — прочти перед решением задач.
+
 # Vector2D (dunder / magic methods)
 
 Implement a `Vector2D(x, y)` class with:

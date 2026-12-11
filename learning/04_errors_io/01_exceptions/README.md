@@ -1,3 +1,5 @@
+> 📖 **Теория модуля:** [./THEORY.md](./THEORY.md) — прочти перед решением задач.
+
 # Safe nested lookup
 
 Implement `get_in(data, path, default=None)`.
