@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Demo Page</title></head>
+<body>
+  <h1 id="title">Hello, world</h1>
+  <input id="name" placeholder="your name">
+  <p id="greeting">Hello, stranger</p>
+  <button id="greet">Greet</button>
+  <script>
+    document.getElementById('greet').addEventListener('click', function () {
+      var n = document.getElementById('name').value || 'stranger';
+      document.getElementById('greeting').textContent = 'Hello, ' + n;
+    });
+  </script>
+</body>
+</html>

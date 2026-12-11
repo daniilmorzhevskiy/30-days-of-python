@@ -1,5 +1,12 @@
 # 🐍 30 Days Of Python
 
+> **Test-driven learning track → [LEARNING.md](./LEARNING.md)**
+> This fork adds a graded, test-driven path to **Strong Junior Python Developer**
+> under [`learning/`](./learning) (fundamentals → OOP → pythonic → mini-projects)
+> and [`advanced/`](./advanced) (pytest, build-your-own-API with Flask & FastAPI,
+> Playwright, Selenium), plus a [`postman_js/`](./postman_js) track for API
+> testing in JavaScript. The `NN_Day_*` folders below remain as reference reading.
+
 |# Day | Topics                                                    |
 |------|:---------------------------------------------------------:|
 | 01  |  [Introduction](./readme.md)|
@@ -68,20 +75,6 @@ Every contribution, big or small, makes a huge difference. Thank you for your su
   <small> Second Edition: July, 2021</small>
   </sub>
 </div>
-
-🇫🇷 [French](./French/README_fr.md)
-SP [Spanish](./Spanish/readme.md)
-DE [German](./German/readme.md)
-🇧🇷 [Portuguese](./Portuguese/README.md)
-🇨🇳 [Chinese](./Chinese/README.md)
-🇬🇷 [Greek](./Greek/readme.md)
-SA [Arabic](./Arabic/readme.md)
-KO [Korean](./Korean/readme_ko.md)
-UK [Ukrainian](./Ukrainian/readme.md)
-UZ [Uzbek](./Uzbek)
-FA [Persain](./Persain/readme.md)
-RU [Russian](./Russian/readme.md)
-
 
 [Day 2 >>](./02_Day_Variables_builtin_functions/02_variables_builtin_functions.md)
 

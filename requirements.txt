@@ -1,0 +1,14 @@
+# Core learning + testing
+pytest==8.3.4
+pytest-cov==6.0.0
+
+# --- advanced/api track ---
+flask==3.1.0
+fastapi==0.115.6
+uvicorn==0.34.0
+httpx==0.28.1            # test client for FastAPI + async HTTP
+requests==2.32.3
+
+# --- advanced/playwright + selenium ---
+playwright==1.49.1
+selenium==4.27.1
